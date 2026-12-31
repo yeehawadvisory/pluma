@@ -1,23 +1,21 @@
-# Una misma ave en dos idiomas y en Python
+# El barranquero andino en dos idiomas
 
 [Volver a Pluma](README.es.md) · [English](how-it-works.md)
 
-Si abres [esta ficha de Pluma](https://yeehawadvisory.com/plumaplot/#FP076) en español, verás *Barranquero andino*. Si un amigo abre el mismo enlace en inglés, verá *Andean Motmot*. Los dos verán la misma ilustración, el mismo nombre científico y los mismos siete colores.
+La [misma ficha de Pluma](https://yeehawadvisory.com/plumaplot/#FP076) dice *Barranquero andino* en español y *Andean Motmot* en inglés. En ambos idiomas el enlace termina en `FP076`. Es el número que identifica a *Momotus aequatorialis* en el catálogo y se conserva aunque cambie el nombre.
 
-Quería que, si te gustaban esos colores, pudieras usarlos en un gráfico. Podía copiar los siete códigos a mano. Pero si corregía un color en la guía, ¿cómo iba a encontrar todos los lugares donde lo había usado?
+Quería que, si te gustaban los colores de la guía, pudieras usarlos en un gráfico. Si guardaba otra copia en Python, tendría que hacer cada corrección dos veces. Por eso la guía y [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) toman los colores de un mismo catálogo.
 
-## Busca el barranquero en Python
+## El barranquero en Python
 
-El código `FP076` al final del enlace es el identificador permanente del ave en el catálogo. Una vez que hayas [instalado PlumaPlot 0.6.0](https://github.com/yeehawadvisory/plumaplot/blob/v0.6.0/README.md#install-with-conda), prueba con el código y los dos nombres.
+Con PlumaPlot instalado, puedes buscar el ave por cualquiera de los dos nombres y obtener los mismos siete colores que con `FP076`.
 
 ```python
 import plumaplot as pp
 
 colores = pp.palette("FP076")
-es = "Barranquero andino"
-en = "Andean Motmot"
-assert pp.palette(es) == colores
-assert pp.palette(en) == colores
+assert pp.palette("Barranquero andino") == colores
+assert pp.palette("Andean Motmot") == colores
 print(*colores)
 print(pp.accent("FP076"))
 ```
@@ -27,22 +25,20 @@ print(pp.accent("FP076"))
 #AC2234
 ```
 
-La guía y la biblioteca de Python toman los colores de un mismo catálogo. Comparé las 150 aves de la guía con las de PlumaPlot 0.6.0 usando el código de cada ave. Los 1.050 colores coincidieron en el mismo orden. Si dos colores cambian de lugar, esta prueba lo detecta. Contarlos no bastaría.
+Comparé las 150 aves de Pluma con las de PlumaPlot 0.6.0 por su número de catálogo. Los 1.050 colores coincidieron en el mismo orden.
 
 ## Por qué el rojo va aparte
 
-Ordené los siete colores para que los valores más altos se vieran más claros.
+Cuanto más alto es el valor, más claro es el color. En una escala de claridad de 0 para el negro a 100 para el blanco, el segundo azul mide **37**, el dorado pálido **87** y el rojo del iris **38**. Si pusiera el rojo después del dorado, el valor más alto se vería casi tan oscuro como el segundo más bajo.
 
-En una escala de claridad que va de 0 para el negro a 100 para el blanco, el segundo azul mide **37**, el dorado claro **87** y el rojo del iris **38**. Si pusiera el rojo después del dorado, el valor más alto se vería casi tan oscuro como el segundo más bajo. Por eso uso el rojo para destacar un dato.
+Son valores redondeados de claridad CIELAB calculados a partir de los colores del gráfico. En [las mediciones publicadas para el barranquero](https://github.com/yeehawadvisory/plumaplot/blob/v0.6.0/plumaplot/seven.csv#L77), cada paso fue más claro que el anterior tanto en la escala original como en [cinco simulaciones de diferencias en la visión del color](https://github.com/yeehawadvisory/plumaplot/blob/v0.6.0/benchmarks/README.md). Para saber con qué precisión se interpreta el gráfico, habría que probarlo con lectores.
 
-Esas cifras son valores redondeados de claridad CIELAB, calculados a partir de los colores del gráfico. En [las pruebas publicadas](https://github.com/yeehawadvisory/plumaplot/blob/v0.6.0/plumaplot/seven.csv#L77), cada paso fue más claro que el anterior tanto en la escala original como en [cinco simulaciones de diferencias en la visión del color](https://github.com/yeehawadvisory/plumaplot/blob/v0.6.0/benchmarks/README.md). Las simulaciones permiten detectar si se invierte el orden. Para saber qué tan bien se interpreta el gráfico hay que probarlo con personas.
+## ¿Y si no sé cómo se llama el ave?
 
-## ¿Y si el ave todavía no está en la guía?
+Guarda la foto en [Mi diario](https://yeehawadvisory.com/plumaplot/#diario). Si quieres ayuda, al tocar **Enviar** compartes una copia y, si lo deseas, la ciudad o la región donde la tomaste. Tus notas quedan en tu dispositivo. Pluma guarda un código privado para consultar la respuesta sin pedirte una cuenta ni un correo. Si borras los datos de la aplicación, puedes perder el diario y el código. Conserva las fotos originales.
 
-Puedes guardar un ave sin identificar en [Mi diario](https://yeehawadvisory.com/plumaplot/#diario). Si pides ayuda, Pluma envía una copia de la foto y la ciudad o región que decidas compartir. Tus notas quedan en tu dispositivo. La aplicación guarda un código privado para consultar la respuesta sin que tengas que abrir una cuenta ni dar tu correo. Conserva la foto original. Si borras los datos de la aplicación, puedes perder el diario y el código.
+Si identificamos una especie que falta en la guía, puedo contar las solicitudes sin incluir fotos ni ubicaciones en el catálogo. Cada ave de Pluma tiene siete colores. Solo incorporo una paleta a PlumaPlot si aporta una opción para hacer gráficos que la colección aún no ofrece.
 
-Si la especie falta en la guía, puedo contar las solicitudes sin incluir fotos ni ubicaciones en el catálogo. Cada ave nueva de Pluma recibe siete colores. Para incluir una escala en PlumaPlot, evalúo por separado qué aporta frente a las que ya existen.
-
-¿Tus clientes tienen que saber el nombre exacto de algo para encontrarlo en tu catálogo? [Cuéntame cómo lo llaman y dónde se pierden al buscarlo.](https://yeehawadvisory.com/contact)
+Si tus clientes usan un nombre y tu catálogo usa otro para el mismo producto, [cuéntame un caso](https://yeehawadvisory.com/contact).
 
 Federico Rubiano · [Abrir Pluma](https://yeehawadvisory.com/plumaplot/)

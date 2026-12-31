@@ -29,7 +29,7 @@ If the species is missing from the guide, your sighting can help decide which bi
 
 ## How the guide started
 
-I saw a post on LinkedIn about palettes inspired by fish. I wanted to try it with birds, particularly the ones from the American continent. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) for Python, then made the Pluma App as a birding companion and so anyone could look up the bird behind each palette.
+Whenever I am back home it's always a delight to watch dozens of birds visit the feeder my mom has set up. We get a lot of humming birds and the way their feathers light up with iridescence when a ray of un touches them at a certain angle is a view I can't describe.w That insipred me to create this library of palettes, inspired by birds endemic to the American continent. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) for Python, then made the Pluma App as a birding companion and so anyone could look up the bird behind each palette. You can download the package on anaconda.org or Pypi.
 
 [Find the Andean motmot by its English or Spanish name in Python](how-it-works.md)
 
@@ -40,7 +40,3 @@ I saw a post on LinkedIn about palettes inspired by fish. I wanted to try it wit
 </p>
 
 Created by **Federico Rubiano** · Published by [Yeehaw Advisory LLC](https://yeehawadvisory.com/)
-
-The motmot illustration in the animation and screenshot is an AI adaptation of photographs by [Avargasc1](https://commons.wikimedia.org/wiki/File:Barranquero_Andino.jpg) and [Juan Camilo Losada Arias](https://commons.wikimedia.org/wiki/File:Barranuero_Momotus_aequatorialis_2019-04-16.jpg). Both photographs, the illustration and its animation are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-The American flamingo in the guide is an AI adaptation of [a photograph by JeffreyGammon](https://commons.wikimedia.org/wiki/File:American_Flamingo_JG.jpg), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

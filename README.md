@@ -20,16 +20,16 @@ The motmot’s red eye stands out against its black mask. On a chart, that red i
 You don’t need an account to keep a diary or ask for help.
 
 1. Open [My diary](https://yeehawadvisory.com/plumaplot/#diario) and take a photo or choose one from your phone.
-2. Tap **Save to “My diary”**. You can leave the name blank. Your photo and notes stay on this device.
+2. Tap **Save to “My diary”**. You can leave the name blank. Your photo and notes stay on your device.
 3. Tap **Send** if you’d like to share a copy for identification. The city or region is optional.
 
 Return to **My sightings** in the same app on this device to check for a reply. Requests expire after 30 days.
 
-If the species is missing from the guide, your sighting can help me decide which bird to add next. We don’t publish your photo.
+If the species is missing from the guide, your sighting can help decide which bird will be added next. You can opt in if you'd like your photo to be showcased.
 
 ## How the guide started
 
-I saw a post on LinkedIn about using the colors of fish to plot data. I wanted to try it with birds of the Americas. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) for Python, then made Pluma so you could look up the bird behind each palette.
+I saw a post on LinkedIn about palettes inspired by fish. I wanted to try it with birds, particularly the ones from the American continent. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) for Python, then made the Pluma App as a birding companion and so anyone could look up the bird behind each palette.
 
 [Find the Andean motmot by its English or Spanish name in Python](how-it-works.md)
 

@@ -11,7 +11,7 @@ Pluma is a free illustrated guide to 150 birds of the Americas in English and Sp
   <img src="assets/motmot-en.gif" alt="An Andean motmot flies to a branch, swings its long tail, tilts its head and blinks. Seven colors appear from deep blue to pale gold, followed by the red of its eye as a separate marker.">
 </picture>
 
-The motmot’s red eye stands out against its black mask. On a chart, that red is almost as dark as the second blue. I use it to mark a single observation and keep the seven colors in order from dark to light.
+The motmot’s red eye stands out against its black mask. I kept that red as an accent for highlighting a single point on a chart. The other seven colors run from dark to light.
 
 **[See the Andean motmot in Pluma](https://yeehawadvisory.com/plumaplot/#FP076)** and compare the illustration with three photographs.
 
@@ -23,15 +23,17 @@ You don’t need an account to keep a diary or ask for help.
 2. Tap **Save to “My diary”**. You can leave the name blank. Your photo and notes stay on your device.
 3. Tap **Send** if you’d like to share a copy for identification. The city or region is optional.
 
-Return to **My sightings** in the same app on this device to check for a reply. Requests expire after 30 days.
+Check **My sightings** on the same device for a reply. Requests expire after 30 days.
 
-If the species is missing from the guide, your sighting can help decide which bird will be added next. You can opt in if you'd like your photo to be showcased.
+If the bird is missing from the guide, your sighting can help me decide which species to add next. Photos sent for identification stay private.
 
 ## How the guide started
 
-Whenever I am back home it's always a delight to watch dozens of birds visit the feeder my mom has set up. We get a lot of humming birds and the way their feathers light up with iridescence when a ray of un touches them at a certain angle is a view I can't describe.w That insipred me to create this library of palettes, inspired by birds endemic to the American continent. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot) for Python, then made the Pluma App as a birding companion and so anyone could look up the bird behind each palette. You can download the package on anaconda.org or Pypi.
+Whenever I’m back home, I love watching the dozens of birds that visit my mom’s feeder. It’s hard to put the iridescence of a hummingbird into words. It turns its head, the sun catches its feathers at just the right angle, and a new color flashes into view.
 
-[Find the Andean motmot by its English or Spanish name in Python](how-it-works.md)
+I wanted to use those colors in my charts. I built [PlumaPlot](https://github.com/yeehawadvisory/plumaplot), a Python library of palettes inspired by birds of the Americas. Then I made Pluma so you could look up each bird and keep a diary of the ones you see.
+
+[Explore the motmot’s seven colors](https://yeehawadvisory.github.io/plumaplot/#FP076) · [Try PlumaPlot in Python](https://github.com/yeehawadvisory/plumaplot#try-a-palette)
 
 <p align="center">
   <a href="https://yeehawadvisory.com/plumaplot/#guia"><img src="assets/guide-en.png" width="32%" alt="Open the guide to search by bird name or browse the illustrated list."></a>
@@ -39,4 +41,4 @@ Whenever I am back home it's always a delight to watch dozens of birds visit the
   <a href="https://yeehawadvisory.com/plumaplot/#diario"><img src="assets/diary-en.png" width="32%" alt="Open My diary to take a photo, choose one from your phone or see your sightings."></a>
 </p>
 
-Created by **Federico Rubiano** · Published by [Yeehaw Advisory LLC](https://yeehawadvisory.com/)
+Created by **Federico Rubiano** · Published by [Yeehaw Advisory LLC](https://yeehawadvisory.com/) · [Illustration credits](CREDITS.md)
